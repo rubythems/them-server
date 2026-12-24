@@ -40,6 +40,7 @@ template_state:
     - ".rubocop_gradual.lock"
     - ".simplecov"
     - ".structuredmerge/kettle-jem.yml"
+    - ".yardopts"
     - AGENTS.md
     - Appraisal.root.gemfile
     - Appraisals
@@ -98,6 +99,7 @@ template_state:
     - gemfiles/ruby_3_4.gemfile
     - gemfiles/unlocked_deps.gemfile
     - mise.toml
+    - sig/them/server.rbs
     - spec/them/server/version_spec.rb
     - them-server.gemspec
   config_defaults:
