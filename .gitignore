@@ -59,3 +59,8 @@ Appraisal.*.gemfile.lock
 
 # Bundler
 /vendor/bundle*/
+
+# Build Artifacts
+
+# Bundler
+Gemfile.local.lock
